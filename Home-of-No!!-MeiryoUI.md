@@ -16,3 +16,4 @@ In other words, this program change fonts in Win32/WinForms program's title bar,
 
 # For developers
 
+Source files and translate document(written in Japanese)]
