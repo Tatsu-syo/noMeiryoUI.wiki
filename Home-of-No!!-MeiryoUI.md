@@ -14,6 +14,14 @@ In other words, this program change fonts in Win32/WinForms program's title bar,
 
 # Roadmap
 
+Future version feature what I thinking.
+
+- Improved Windows 11 compatibility(preset, version display)
+- Improved Button description(Japanese, English)
+- Fix:Window size when large font is specified
+- Fix:Save font size by points.(Break backward compatibility)
+- UTF-8 language file (Create language file easier)
+
 # For developers
 
-Source files and translate document(written in Japanese)]
+[[Source-files-and-translate-document(JP)]](written in Japanese)]
