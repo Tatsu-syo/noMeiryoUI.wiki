@@ -21,7 +21,7 @@ Programs that ignore system font settings, No!! Meiryo UI don't effects.
 
 Future version feature what I thinking.
 
-- Improved Windows 11 compatibility(preset, version display)
+- ~~Improved Windows 11 compatibility(preset, version display)~~ (Implemented on Version 2.42)
 - Improved Button description(Japanese, English)
 - Fix:Window size when large font is specified
 - Fix:Save font size by points.(**Break backward compatibility**)
