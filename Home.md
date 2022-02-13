@@ -17,6 +17,10 @@ In other words, this program change fonts in Win32/WinForms program's title bar,
 This program sets system font setting.  
 Programs that ignore system font settings, No!! Meiryo UI don't effects.
 
+# FAQ
+
+FAQ is here. [[FAQ]]
+
 # Roadmap
 
 Future version feature what I thinking.
