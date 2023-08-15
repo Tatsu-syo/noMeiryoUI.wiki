@@ -17,6 +17,22 @@ In other words, this program change fonts in Win32/WinForms program's title bar,
 This program sets system font setting.  
 Programs that ignore system font settings, No!! Meiryo UI don't effects.
 
+# Recommended action before use this program
+
+If you change system font by this software you should take backup current registry by this command line.
+
+```
+REG SAVE "HKCU\Control Panel" %LOCALAPPDATA%\noMeiryoUI_HKCU.reg /y
+```
+
+Regestry backup file is created on LOCALAPPDATA folder.
+
+If some trouble occured after system font change, you restore registry by this command line. And sign off or reboot.
+
+```
+REG RESTORE "HKCU\Control Panel" %LOCALAPPDATA%\noMeiryoUI_HKCU.reg
+```
+
 # FAQ
 
 FAQ is here. [[FAQ]]
