@@ -5,6 +5,10 @@
 No!! Meiryo UI sets system font settings.  
 If program don't look system font settings, font in not changed.
 
+If you want to change such fonts, you will change registry or edit font itself.
+
+For example, FontCreator to edit the font file information, and use xcopy command to replace the edited font files with the original font files.
+
 ## Trouble shooting
 
 ## Title bar is too big
