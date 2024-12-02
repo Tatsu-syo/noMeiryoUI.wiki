@@ -42,10 +42,11 @@ FAQ is here. [[FAQ]]
 Future version feature what I thinking.
 
 - ~~Improved Windows 11 compatibility(preset, version display)~~ (Implemented on Version 2.42)
-- Improved Button description(Japanese, English)
-- Fix:Window size when large font is specified
-- Fix:Save font size by points.(**Break backward compatibility**)
-- UTF-8 language file (Create language file easier)(**Break backward compatibility**)
+- ~~Improved Button description(Japanese, English)~~
+- ~~Fix:Window size when large font is specified~~
+- ~~Fix:Save font size by points.(**Break backward compatibility**)~~
+- ~~UTF-8 language file (Create language file easier)(**Break backward compatibility**)~~
+- Change system fonts automatically with delay to avoid system restore system fonts settings.
 
 # For developers
 
