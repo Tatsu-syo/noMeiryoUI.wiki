@@ -11,13 +11,24 @@ For example, FontCreator to edit the font file information, and use xcopy comman
 
 ## Trouble shooting
 
-## Title bar is too big
+### To avoid lost your font settings
+
+Some trigger action resets your system font settings.
+
+To avoid reset your system font settings, use this method.
+
+1. Save your font settings file using the File - Save Font settings... menu option.
+2. Create batch file `(Absolute path where you installed No!! Meiryo UI)noMeiryoUI.exe (your font settings file) -set`
+3. Copy the batch file in the startup folder.
+4. When you sign in, your font settings are automatically applied.
+
+### Title bar is too big
 
 Once you title bar's font larger after change smaller, title bar is too big.
 
 If you occured this trouble, use [Re-Metrix](https://github.com/Tatsu-syo/ReMetrics).
 
-## Can't restore system fonts and window elements completely
+### Can't restore system fonts and window elements completely
 
 If you can't restore system fonts and window elements completely, you can use these way.
 
