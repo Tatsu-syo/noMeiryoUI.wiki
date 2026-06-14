@@ -1,5 +1,7 @@
 Welcome to the No!! MeiryoUI wiki!
 
+English | [[ja/home]](日本語)
+
 # About No!! MeiryoUI
 
 This program sets system font setting on Windows 8.1/10/11.  
@@ -46,7 +48,8 @@ Future version feature what I thinking.
 - ~~Fix:Window size when large font is specified~~
 - ~~Fix:Save font size by points.(**Break backward compatibility**)~~
 - ~~UTF-8 language file (Create language file easier)(**Break backward compatibility**)~~
-- Change system fonts automatically with delay to avoid system restore system fonts settings.
+- ~~Change system fonts automatically with delay to avoid system restore system fonts settings.~~
+- Make installer
 
 # For developers
 
