@@ -53,4 +53,4 @@ Future version feature what I thinking.
 
 # For developers
 
-[[Source-files-and-translate-document(JP)]](written in Japanese)]
+[Develop and translate(JP)](https://github.com/Tatsu-syo/noMeiryoUI/wiki/%E9%96%8B%E7%99%BA%E3%81%8A%E3%82%88%E3%81%B3%E7%BF%BB%E8%A8%B3)
