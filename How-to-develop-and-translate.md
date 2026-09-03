@@ -90,7 +90,7 @@ CAPTION_SIZE_8=11
 CAPTION_CHARSET_8=1  
 ```
 
-## Translate
+## Translate help file
 
 ### Requirement softwares for translate application
 
@@ -104,6 +104,15 @@ CAPTION_CHARSET_8=1
 3. Translate each files. Help file name format is same as language file.
 4. Execute `hhc help_(language tag)-(locale code).hhp`.
 5. Check translations.
+
+### Encoding
+
+You **must** use the encodings below.  
+Because HTML help don't support UTF-8 in left navigation pane.
+
+- .hhp file (Help file compiler setting) : your locale language (for example, in China use GB2312)
+- ToC.hhc file (Navigation pain contents) : your locale language (for example, in Taiwan use Big-5)
+- *.html (Help contents) : UTF-8
 
 ## Packaging
 
